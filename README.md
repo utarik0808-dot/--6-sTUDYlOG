@@ -1,1 +1,1 @@
-# --6-sTUDYlOG
+# --6-StudyLog
